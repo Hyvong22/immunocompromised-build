@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b6jtwacudswm1"
+path="res://.godot/imported/IntroSceneDialogue.dialogue-42e1ff0049d2f9fbbe56a4c379df815a.tres"
+
+[deps]
+
+source_file="res://IntroSceneDialogue.dialogue"
+dest_files=["res://.godot/imported/IntroSceneDialogue.dialogue-42e1ff0049d2f9fbbe56a4c379df815a.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,76 @@
+[background arg="res://backgrounds/gray_background.png" fade="0.0" transition="Simple Fade"]
+[wait time="1.0"]
+What is your name?
+[wait time="1.0"]
+[text_input var="player_name"]
+[wait time="1.5"]
+[background arg="res://backgrounds/master bedroom.jpg" fade="5.0"]
+[wait time="5.0"]
+[music path="res://music/Troubadeck 32 Perserverance.ogg" fade="5.0" volume="-10.0"]
+player: Ugh... What time is it?
+You wake up to stare at the ceiling, slightly dazed as the early morning sunlight gently beams through your window.
+You groggily turn to look at the clock on your dresser. The red segments read 6\:30 AM.
+As you begin to drift back asleep under the comfortable atmosphere, you suddenly jolt back awake.
+player: Shoot! Today's my first day at work!
+With the force of realization hitting you, you're reminded that today is your first day as a new employee at Anteria, a corporation that specializes in security and defense operations.
+There was an open position in the organization that was searching for new recruits in the combat division, which you happened to get accepted into.
+Scrambling out of bed to get ready, you fly through the hallways of your apartment to freshen up and prepare for work before leaving.
+[wait time="1.5"]
+[background arg="res://backgrounds/entrance.jpg" fade="5.0"]
+[wait time="5.0"]
+Before heading out, you stand in front of the mirror at the front door to check your reflection.
+As instructed by the corporation's recruiter, you wore the special forces uniform, branded with Anteria's signature badge.
+Before leaving your apartment, you check one last time to make sure that there were no issues with your appearance before finally walking out of the door.
+[wait time="1.5"]
+[background arg="res://backgrounds/front.jpg" fade="5.0"]
+[wait time="5.0"]
+Stepping out onto the street, you find yourself momentarily blinded by the sunlight.
+As you make your way to the heart of the city to find Anteria's Headquarters, you take in the fresh air and gentle breeze in the morning atmosphere.
+[music fade="0.0" volume="0.0"]
+Suddenly, a scream rings out from beside you, followed by a harsh rumble in the ground.
+player: ?!
+You turn to find a green, goopy creature on the street, readying to attack an innocent civilian, who has their arms raised in an attempt to shield themselves from the imminent blow.
+Without thinking, your body instantly rushes forward on its own to shield the civilian.
+However, the impact that you were expecting never came.
+Instead, you hear a swinging sound of a weapon that rings out into the frozen air.
+You turn in time to see remnants of green goo dissipate into the air, along with a man in a hazmat suit standing in front of you.
+On his chest, you can see Anteria's signature badge snugly hooked onto the yellow material of the suit.
+Before you can speak, the man suddenly stops in his tracks.
+premeet_helios: Huh? That uniform…
+premeet_helios: You must be the new recruit for Anteria, right?
+player: Um... Yes, sir.
+premeet_helios: What division and squadron are you in?
+player: Division L Squadron C, sir.
+premeet_helios: Oh, the Cytotoxic Lymphocytes…
+The man pauses for a moment before continuing.
+helios: Anyways, I'm Helios, one of Anteria's captains.
+You both shake hands before he continues further.
+helios: Anyways, as you know, the city’s outer walls have never been that strong… That old mayor pays no attention to it and relies too heavily on Anteria for the city's protection from invaders.
+helios: As you can tell from the recent attack, there’s been an influx of intruders recently.
+helios: So... your job as a combatant may become much harder to reflect that.
+Helios opens his mouth again as if to speak further, but he abruptly stops.
+helios: I’ll bring you to the commander. She’ll explain everything to you.
+You both begin to walk together, both pairs of footsteps echoing in the slightly heavier morning atmosphere.
+helios: Oh, and another thing. It's good you tried to protect someone, but you should still be careful.
+[wait time="1.5"]
+[background arg="res://backgrounds/Office_BG (3).png" fade="5.0"]
+[wait time="5.0"]
+[music path="res://music/Patreon Challenge 03.ogg" fade="5.0" volume="-10.0"]
+helios: Commander Xinh, I’ve brought the new recruit.
+xinh: Ah, welcome. I heard from Captain Helios about your run-in with a wave of invaders.
+xinh: Then, you must already know about the recent increase in invaders around the city.
+Before you can even take another breath, Xinh wastes no time as she immediately segues into the next topic of your position at Anteria.
+xinh: As a member of the Cytotoxic Lymphocytes, or Unit CD8T for communication purposes, your role is to fend these intruders off and keep the city safe.
+xinh: To do that, you'll need this.
+Xinh hands you a white blaster.
+xinh: It's a Granzyme Gun. It'll help weaken and eliminate any invaders you might come across.
+xinh: Now, go with Captain Helios. Your first mission has already been assigned.
+xinh: We’ve gotten word from dispatch that another attack on the city may start soon.
+[wait time="1.5"]
+[background arg="res://backgrounds/front.jpg" fade="5.0"]
+[wait time="5.0"]
+helios: Before you get started in actual combat, I'll give you a few instructions. Pay close attention.
+helios: First, movement. Like Commander Xinh said, you'll use your Granzyme Gun to shoot and kill invaders.
+helios: To move around, use the WASD keys. To shoot your Granzyme Gun, use the left mouse button or the space bar.
+helios: Second, combat. You'll face a set amount of invaders in waves. You must eliminate all of them before continuing to the next wave.
+helios: That should be it. The invaders are coming now! Get ready!

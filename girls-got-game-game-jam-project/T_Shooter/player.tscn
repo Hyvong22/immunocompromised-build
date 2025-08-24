@@ -1,0 +1,53 @@
+[gd_scene load_steps=4 format=3 uid="uid://csxrk5cyrrsrw"]
+
+[ext_resource type="Script" uid="uid://bk5n652nfl3ur" path="res://T_Shooter/player.gd" id="1_4flbx"]
+[ext_resource type="AudioStream" uid="uid://e3qja53ak34y" path="res://music/laserShoot.wav" id="2_roefl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_onrkg"]
+radius = 46.0109
+
+[node name="Player" type="CharacterBody2D"]
+position = Vector2(-24, 0)
+script = ExtResource("1_4flbx")
+
+[node name="GunOutline" type="Polygon2D" parent="."]
+position = Vector2(-29, 3)
+scale = Vector2(9.52016, 11.0053)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(3.51247, -1.72059, 10.9906, -1.72059, 10.9906, 1.14706, 7.29518, 1.14706, 3.51247, 1.14706)
+
+[node name="Polygon2D" type="Polygon2D" parent="GunOutline"]
+position = Vector2(-3.58314, 0.120072)
+scale = Vector2(1.30312, 0.874882)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(10.4073, -2.83761, 11.3275, -2.83761, 11.7776, -2.83761, 11.7776, 1.8361, 10.4073, 1.8361)
+
+[node name="Gun" type="Polygon2D" parent="."]
+position = Vector2(-30, 2)
+scale = Vector2(9.47756, 8.3555)
+polygon = PackedVector2Array(3.51247, -1.72059, 10.9906, -1.72059, 10.9906, 1.14706, 7.29518, 1.14706, 3.51247, 1.14706)
+
+[node name="Polygon2D" type="Polygon2D" parent="Gun"]
+position = Vector2(0, 0.186133)
+polygon = PackedVector2Array(10.4073, -2.83761, 11.3275, -2.83761, 11.6064, -2.81913, 11.6064, 1.84846, 10.4073, 1.8361)
+
+[node name="PlayerOutline" type="Polygon2D" parent="."]
+scale = Vector2(8.82569, 8.71794)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-3, -6, 3, -6, 6, -3, 6, 3, 3, 6, -3, 6, -6, 3, -6, -3)
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+scale = Vector2(8, 8)
+color = Color(0.156863, 0.317647, 0.501961, 1)
+polygon = PackedVector2Array(-3, -6, 3, -6, 6, -3, 6, 3, 3, 6, -3, 6, -6, 3, -6, -3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_onrkg")
+
+[node name="ShootPart" type="Node2D" parent="."]
+position = Vector2(91, 0)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_roefl")
+volume_db = -8.0
+bus = &"SFX"

@@ -1,0 +1,69 @@
+[gd_scene load_steps=3 format=3 uid="uid://b4cnjb7svpk8b"]
+
+[ext_resource type="Script" uid="uid://bo0cyafv5bm48" path="res://color_match.gd" id="1_iatae"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_iatae"]
+
+[node name="Color_Match" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_iatae")
+
+[node name="GridContainer" type="GridContainer" parent="."]
+offset_left = 336.0
+offset_top = 286.0
+offset_right = 846.0
+offset_bottom = 604.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/h_separation = 15
+theme_override_constants/v_separation = 15
+columns = 3
+
+[node name="Red" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+toggle_mode = true
+button_group = SubResource("ButtonGroup_iatae")
+text = "Red"
+
+[node name="Green" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+toggle_mode = true
+button_group = SubResource("ButtonGroup_iatae")
+text = "Green"
+
+[node name="Blue" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+toggle_mode = true
+button_group = SubResource("ButtonGroup_iatae")
+text = "Blue"
+
+[node name="Orange" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+toggle_mode = true
+button_group = SubResource("ButtonGroup_iatae")
+text = "Orange"
+
+[node name="Yellow" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+toggle_mode = true
+button_group = SubResource("ButtonGroup_iatae")
+text = "Yellow"
+
+[node name="Purple" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+toggle_mode = true
+button_group = SubResource("ButtonGroup_iatae")
+text = "Purple"

@@ -1,0 +1,103 @@
+[gd_scene load_steps=11 format=3 uid="uid://5045hi627ryq"]
+
+[ext_resource type="Script" uid="uid://dermu3n0ht8j1" path="res://T_Shooter/t_shooter.gd" id="1_8loe8"]
+[ext_resource type="PackedScene" uid="uid://csxrk5cyrrsrw" path="res://T_Shooter/player.tscn" id="1_pcimm"]
+[ext_resource type="FontFile" uid="uid://lbt1qlqpttds" path="res://MADE TOMMY Black_PERSONAL USE.otf" id="3_tsmgm"]
+[ext_resource type="Script" uid="uid://dh3q054of14pf" path="res://T_Shooter/score.gd" id="4_tsmgm"]
+[ext_resource type="Script" uid="uid://tcj1gor5lj3r" path="res://T_Shooter/wave.gd" id="5_goutw"]
+[ext_resource type="AudioStream" uid="uid://d1v7vhn4lmwf8" path="res://music/Sketchbook 2024-04-24_01.ogg" id="6_f6877"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_pcimm"]
+normal = Vector2(0, 1)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_irmib"]
+normal = Vector2(1, 0)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_nnkaw"]
+normal = Vector2(-1, 0)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_57dro"]
+
+[node name="t_shooter" type="Node2D"]
+script = ExtResource("1_8loe8")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -18.0
+offset_top = -23.0
+offset_right = 1171.0
+offset_bottom = 669.0
+color = Color(0.701961, 0.27451, 0.266667, 1)
+
+[node name="Player" parent="." instance=ExtResource("1_pcimm")]
+position = Vector2(568, 428)
+
+[node name="Walls" type="StaticBody2D" parent="."]
+
+[node name="Top" type="CollisionShape2D" parent="Walls"]
+shape = SubResource("WorldBoundaryShape2D_pcimm")
+
+[node name="Left" type="CollisionShape2D" parent="Walls"]
+shape = SubResource("WorldBoundaryShape2D_irmib")
+
+[node name="Right" type="CollisionShape2D" parent="Walls"]
+position = Vector2(1152, 0)
+shape = SubResource("WorldBoundaryShape2D_nnkaw")
+
+[node name="Bottom" type="CollisionShape2D" parent="Walls"]
+position = Vector2(0, 648)
+shape = SubResource("WorldBoundaryShape2D_57dro")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true
+
+[node name="UI" type="Node2D" parent="."]
+z_index = 20
+
+[node name="Control" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="Score" type="Label" parent="UI/Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.00154321
+anchor_right = 1.0
+anchor_bottom = 0.179012
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_tsmgm")
+theme_override_font_sizes/font_size = 70
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_tsmgm")
+metadata/_edit_use_anchors_ = true
+
+[node name="Wave" type="Label" parent="UI/Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0173611
+anchor_top = 0.82716
+anchor_right = 0.181424
+anchor_bottom = 0.984568
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_tsmgm")
+theme_override_font_sizes/font_size = 50
+text = "100"
+vertical_alignment = 2
+script = ExtResource("5_goutw")
+metadata/_edit_use_anchors_ = true
+
+[node name="SceneTimer" type="Timer" parent="."]
+wait_time = 12.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_f6877")
+volume_db = -8.0
+autoplay = true
+bus = &"Music"
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="SceneTimer" to="." method="_on_scene_timer_timeout"]

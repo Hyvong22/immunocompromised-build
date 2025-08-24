@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3 uid="uid://dxsy7hi4mhqlm"]
+
+[ext_resource type="Script" uid="uid://cvbuxjofdv7jy" path="res://T_Shooter/enemy.gd" id="1_mii45"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gkak2"]
+radius = 23.0
+height = 74.0
+
+[node name="Enemy" type="CharacterBody2D"]
+scale = Vector2(0.797184, 0.818165)
+script = ExtResource("1_mii45")
+
+[node name="Outline" type="Polygon2D" parent="."]
+position = Vector2(-36.7978, 0.297615)
+scale = Vector2(1.20225, 1.20238)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-1, -41, -1, 43, 88, 0)
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+position = Vector2(-31, 0)
+color = Color(0.313726, 0.678431, 0.415686, 1)
+polygon = PackedVector2Array(-1, -41, -1, 43, 88, 0)
+
+[node name="Hitbox" type="Area2D" parent="."]
+
+[node name="HitboxShape" type="CollisionShape2D" parent="Hitbox"]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_gkak2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_gkak2")
+
+[node name="StunTimer" type="Timer" parent="."]
+wait_time = 0.1
+one_shot = true
+
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="timeout" from="StunTimer" to="." method="_on_stun_timer_timeout"]

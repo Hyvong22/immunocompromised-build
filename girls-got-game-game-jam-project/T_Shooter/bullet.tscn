@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3 uid="uid://cu0mswlfefamc"]
+
+[ext_resource type="Script" uid="uid://hy3da0ypib76" path="res://T_Shooter/bullet.gd" id="1_v7oki"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_v8qja"]
+radius = 4.15748
+height = 10.0
+
+[node name="Bullet" type="Area2D"]
+scale = Vector2(1.49824, 1.43182)
+script = ExtResource("1_v7oki")
+
+[node name="Outline" type="Polygon2D" parent="."]
+scale = Vector2(1.85111, 2.26804)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-3, -3, -2, -3, 2, -3, 3, -3, 4, -2, 5, -1, 5, 1, 4, 2, 3, 3, 2, 3, -2, 3, -3, 3, -4, 2, -5, 1, -5, -1, -4, -2)
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+scale = Vector2(1.70492, 2.03854)
+color = Color(0.941176, 0.596078, 0.34902, 1)
+polygon = PackedVector2Array(-3, -3, -2, -3, 2, -3, 3, -3, 4, -2, 5, -1, 5, 1, 4, 2, 3, 3, 2, 3, -2, 3, -3, 3, -4, 2, -5, 1, -5, -1, -4, -2)
+
+[node name="Hitbox" type="Area2D" parent="." groups=["Enemy_Damage"]]
+
+[node name="HitboxShape" type="CollisionShape2D" parent="Hitbox"]
+rotation = 1.5708
+scale = Vector2(1.43204, 1.49086)
+shape = SubResource("CapsuleShape2D_v8qja")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+scale = Vector2(1.43204, 1.49086)
+shape = SubResource("CapsuleShape2D_v8qja")
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
